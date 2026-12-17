@@ -8,7 +8,7 @@ from torch import nn
 from sklearn.metrics import mean_squared_error, r2_score
 from sklearn.preprocessing import StandardScaler
 
-ROOT = Path("Blueberry-SSC-Prediction")
+ROOT = Path(__file__).resolve().parent
 TARGET = "可溶性固形物含量（%）"
 WEIGHT = ROOT / "weight.pth"
 OUTPUT = ROOT / "MS_CBAM_2DCNN_metrics.csv"
