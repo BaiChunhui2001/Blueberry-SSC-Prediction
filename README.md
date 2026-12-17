@@ -6,7 +6,7 @@ It provides processed spectral datasets (256 MI-selected SG first-derivative fea
 
 ## Usage
 
-Keep all files in the same directory and set `ROOT = Path(__file__).resolve().parent` in the evaluation script if necessary.
+Keep all files in the same directory.
 
 ```bash
 pip install -r requirements.txt
